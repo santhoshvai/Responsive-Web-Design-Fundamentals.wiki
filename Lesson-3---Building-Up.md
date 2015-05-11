@@ -26,12 +26,12 @@ A design pattern for making responsive designs. In which say for example for wid
 ## [Flex Box](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 ```css
 {
-// for parent
+/* for parent */
 display: flex;
 flex-wrap: wrap;
-// for child
+/* for child */
  order: 5;
-// and many more!
+/* and many more! */
 }
 ```
 * Super awesome tool to make responsive layouts
