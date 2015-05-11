@@ -41,6 +41,6 @@ Simply specifying width/height without min is dangeorus because it doesn’t all
 Can also be accomplished by, say,
 ```css
 .nav a {
-  padding: 1.5em; // 1.5 times the font size of the a tag
+  padding: 1.5em; /* 1.5 times the font size of the a tag */
 }
 ```
