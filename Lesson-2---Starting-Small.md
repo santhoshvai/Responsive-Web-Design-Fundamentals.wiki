@@ -5,7 +5,7 @@
 * Hw resolution:  640x960
 * Device-pixel ratio: 2
 * Css resolution: 320x480
-* Css pixels refers the [Device_independent_pixel](http://en.wikipedia.org/wiki/Device_independent_pixel), which is actual physical distance
+* Css pixels refers to the [Device_independent_pixel](http://en.wikipedia.org/wiki/Device_independent_pixel), which is actual physical distance
 
 ## Meta tag
 
