@@ -1,6 +1,6 @@
 ## Hardware pixels are different than css pixels
 
-** IPHONE-4 example **
+**IPHONE-4 example**
 
 * Hw resolution:  640x960
 * Device-pixel ratio: 2
