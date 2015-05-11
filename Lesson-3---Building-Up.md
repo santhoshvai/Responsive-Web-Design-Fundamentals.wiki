@@ -23,4 +23,14 @@ body {
 A design pattern for making responsive designs. In which say for example for wider screens there are 3 columns, for smaller screens there is only only 1 column.
 * see [example already done](http://www.responsivegridsystem.com/)
 
-## Flex Box
+## [Flex Box](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+```css
+// for parent
+display: flex;
+flex-wrap: wrap;
+// for child
+ order: 5;
+// and many more!
+```
+* Super awesome tool to make responsive layouts
+* Be sure to add vendor prefixes!
