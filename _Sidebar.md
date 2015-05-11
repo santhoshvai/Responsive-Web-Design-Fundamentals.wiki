@@ -4,4 +4,4 @@
 
 **[Layout shifter pattern](https://github.com/santhoshvai/Responsive-Web-Design-Fundamentals/wiki/4-Common-Responsive-patterns#layout-shifter)**
 
-**[Off canvas](https://github.com/santhoshvai/Responsive-Web-Design-Fundamentals/wiki/4-Common-Responsive-patterns#off-canvas)
+**[Off canvas](https://github.com/santhoshvai/Responsive-Web-Design-Fundamentals/wiki/4-Common-Responsive-patterns#off-canvas)**
