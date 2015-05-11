@@ -38,3 +38,8 @@
     }
 }
 ```
+# Mostly Fluid
+![Imgur](http://i.imgur.com/TbG4iWn.png)
+* At narrowest viewport, each element simply stacks vertically
+* As the layout gets wider, the grid pattern starts to appear
+* Once layout hits its widest viewport, margins are added to the left and right
