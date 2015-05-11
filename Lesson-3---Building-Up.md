@@ -16,7 +16,7 @@ body {
 }
 ```
 
-**Make breakpoints based on content and not on what devices are popular on the market right now. Basically you must breakpoints based on content, not a predetermined device based usage**
+*Make breakpoints based on content and not on what devices are popular on the market right now. Basically you must breakpoints based on content, not a predetermined device based usage*
 
 ## Fluid grid system
 
