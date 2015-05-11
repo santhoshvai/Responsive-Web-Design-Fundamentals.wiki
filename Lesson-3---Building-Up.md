@@ -22,4 +22,5 @@ body {
 
 A design pattern for making responsive designs. In which say for example for wider screens there are 3 columns, for smaller screens there is only only 1 column.
 * see [example already done](http://www.responsivegridsystem.com/)
+
 ## Flex Box
