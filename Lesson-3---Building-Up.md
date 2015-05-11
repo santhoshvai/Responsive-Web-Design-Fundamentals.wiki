@@ -17,3 +17,9 @@ body {
 ```
 
 **Make breakpoints based on content and not on what devices are popular on the market right now. Basically you must breakpoints based on content, not a predetermined device based usage**
+
+## Fluid grid system
+
+A design pattern for making responsive designs. In which say for example for wider screens there are 3 columns, for smaller screens there is only only 1 column.
+* see [example already done](http://www.responsivegridsystem.com/)
+## Flex Box
