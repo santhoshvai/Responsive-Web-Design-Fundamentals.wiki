@@ -68,7 +68,7 @@
         width: 50%;
     }
 }
-@media screen and (min-width: 450px) {
+@media screen and (min-width: 550px) {
     .dark_blue,
     .light_blue {
         width: 50%;
@@ -84,6 +84,51 @@
         width: 700px;
         margin-left: auto;
         margin-right: auto;
+    }
+}
+```
+# Layout Shifter
+![Imgur](http://i.imgur.com/xn7j3sf.png)
+* Probably the most responsive pattern with multiple breakpoints across several different screen widths
+* The key to this layout is the way that content moves about, instead of reflowing and dropping below other columns
+```html
+<div class="container">
+  <div class="box dark_blue"></div>
+  <div class="container" id="container2"> 
+    <div class="box light_blue"></div>
+    <div class="box green"></div>
+  </div>
+  <div class="box red"></div>
+</div>
+```
+```css
+.container {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+.box {
+    width: 100%;
+}
+@media screen and (min-width: 500px) {
+    .dark_blue {
+        width: 50%;
+    }
+    #container2 {
+        width: 50%;
+    }
+}
+@media screen and (min-width: 600px) {
+    .dark_blue {
+        width: 50%;
+        order: 1; /* appear last, default value is 0*/
+    }
+    #container2 {
+        width: 50%;
+    }
+    .red {
+        width: 50%;
+        order: -1; /* appear first, default value is 0*/
     }
 }
 ```
