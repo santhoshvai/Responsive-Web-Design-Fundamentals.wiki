@@ -91,6 +91,7 @@
 ![Imgur](http://i.imgur.com/xn7j3sf.png)
 * Probably the most responsive pattern with multiple breakpoints across several different screen widths
 * The key to this layout is the way that content moves about, instead of reflowing and dropping below other columns
+### HTML
 ```html
 <div class="container">
   <div class="box dark_blue"></div>
@@ -101,6 +102,7 @@
   <div class="box red"></div>
 </div>
 ```
+### css
 ```css
 .container {
     width: 100%;
@@ -137,12 +139,14 @@
 * Places less frequently used content like navigation, app-menus off screen
 * only if the screen is large enough then the nav/app-menu is shown
 * on smaller screens the app is *typically* shown when the user clicks on the hamburger icon
+### HTML
 ```html
 <nav id="drawer" class="dark_blue">
 </nav>
 <main class="light_blue">
 </main>
 ```
+### CSS
 ```css
 html,
 body,
@@ -176,6 +180,7 @@ nav.open {
     }
 }
 ```
+### JS
 ```js
 menu.addEventListener('click', function(e) {
     drawer.classList.toggle('open');
