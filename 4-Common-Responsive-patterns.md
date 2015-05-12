@@ -133,3 +133,52 @@
 }
 ```
 # Off Canvas
+![Off Canvas](http://i.imgur.com/KiGeFW1.png)
+* Places less frequently used content like navigation, app-menus off screen
+* only if the screen is large enough then the nav/app-menu is shown
+* on smaller screens the app is *typically* shown when the user clicks on the hamburger icon
+```html
+<nav id="drawer" class="dark_blue">
+</nav>
+<main class="light_blue">
+</main>
+```
+```css
+html,
+body,
+main {
+    width: 100%;
+    height: 100%;
+}
+nav {
+    width: 300px;
+    height: 100%;
+    position: absolute;
+    transform: translate(-300px, 0);
+    transition: transform 0.3s ease;
+}
+nav.open {
+    transform: translate(0, 0);
+}
+/* breakpoint that repositions everything back to its normal spot */
+@media screen and (min-width: 600px) {
+    nav {
+        position: relative;
+        transform: translate(0, 0);
+    }
+    body {
+        display: flex;
+        flex-flow: row nowrap;
+    }
+    main {
+        width: auto;
+        flex-grow: 1;/* Allows the element to grow and take up the full remaining width of the viewport*/
+    }
+}
+```
+```js
+menu.addEventListener('click', function(e) {
+    drawer.classList.toggle('open');
+    e.stopPropagation();
+})
+```
