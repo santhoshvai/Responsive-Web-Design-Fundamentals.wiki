@@ -62,3 +62,17 @@
     }
 }
 ``` 
+###  Contained Scrolling
+```css
+div.contained_table {
+    width: 100%;
+    overflow-x: auto;
+}
+```
+```html
+<div class=contained_table>
+  <table>
+  /* The table */
+  </table>
+</div>
+```
