@@ -71,8 +71,8 @@ div.contained_table {
 ```
 ```html
 <div class=contained_table>
-  <table>
-  /* The table */
-  </table>
+   <table>
+      <!-- The table !-->
+   </table>
 </div>
 ```
