@@ -63,6 +63,7 @@
 }
 ``` 
 ###  Contained Scrolling
+Instead of breaking out of the viewport, the table will now flow out of the viewport. The table will now take the same width and scroll within the viewport.
 ```css
 div.contained_table {
     width: 100%;
