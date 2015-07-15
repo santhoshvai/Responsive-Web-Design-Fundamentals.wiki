@@ -43,6 +43,7 @@
 * At narrowest viewport, each element simply stacks vertically
 * As the layout gets wider, the grid pattern starts to appear
 * Once layout hits its widest viewport, margins are added to the left and right, instead of expanding things out
+
 ### HTML
 ```html
 <div class="container">
@@ -91,6 +92,7 @@
 ![Imgur](http://i.imgur.com/xn7j3sf.png)
 * Probably the most responsive pattern with multiple breakpoints across several different screen widths
 * The key to this layout is the way that content moves about, instead of reflowing and dropping below other columns
+
 ### HTML
 ```html
 <div class="container">
@@ -139,6 +141,7 @@
 * Places less frequently used content like navigation, app-menus off screen
 * only if the screen is large enough then the nav/app-menu is shown
 * on smaller screens the app is *typically* shown when the user clicks on the hamburger icon
+
 ### HTML
 ```html
 <nav id="drawer" class="dark_blue">
