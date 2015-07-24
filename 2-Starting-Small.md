@@ -35,7 +35,7 @@ a {
   min-width: 48px;
   min-height: 48px;
 }
-```css
+```
 Simply specifying width/height without min is dangeorus because it doesn’t allow to resize if the content is bigger than the container.
 
 Can also be accomplished by, say,
