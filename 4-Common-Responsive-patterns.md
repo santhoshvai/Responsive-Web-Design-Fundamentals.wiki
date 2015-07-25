@@ -124,14 +124,14 @@
 }
 @media screen and (min-width: 600px) {
     .dark_blue {
-        width: 50%;
+        width: 25%;
         order: 1; /* appear last, default value is 0*/
     }
     #container2 {
         width: 50%;
     }
     .red {
-        width: 50%;
+        width: 25%;
         order: -1; /* appear first, default value is 0*/
     }
 }
