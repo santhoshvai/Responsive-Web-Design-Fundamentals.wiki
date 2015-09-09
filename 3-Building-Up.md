@@ -37,4 +37,4 @@ flex-wrap: wrap;
 * Super awesome tool to make responsive layouts
 * Be sure to add vendor prefixes!
 
-*BONUS:* [FlexBox in 5 minutes](http://flexboxin5.com/)
+**BONUS:** [FlexBox in 5 minutes](http://flexboxin5.com/)
